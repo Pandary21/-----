@@ -1,0 +1,126 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef2ff 100%);
+  color: #1f2a37;
+}
+
+/* 外层容器：让名片居中显示 */
+.card-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* 名片主体 */
+.business-card {
+  width: 360px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  box-shadow: 0 16px 30px rgba(31, 42, 55, 0.12);
+  padding: 28px 24px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* 鼠标悬停时轻微上浮，阴影更柔和 */
+.business-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(31, 42, 55, 0.16);
+}
+
+/* 头像容器 */
+.avatar-box {
+  width: 104px;
+  height: 104px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, #dfe9ff, #b7c9ff);
+  box-shadow: 0 8px 20px rgba(126, 146, 255, 0.3);
+}
+
+.avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* 职位与姓名 */
+.role {
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #6b7a99;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2a37;
+  margin-bottom: 14px;
+}
+
+/* 分隔线 */
+.divider {
+  width: 80px;
+  height: 3px;
+  margin: 0 auto 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7c8cff, #7fd3c4);
+}
+
+/* 联系方式列表 */
+.contact-list {
+  list-style: none;
+  text-align: left;
+  padding-left: 10px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #4a5875;
+  line-height: 2.1;
+}
+
+.icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #edf2ff;
+  color: #5c6cff;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+/* 屏幕适配：保证在窄屏下也能保持良好布局 */
+@media (max-width: 420px) {
+  .business-card {
+    width: 320px;
+    padding: 24px 20px;
+  }
+
+  .name {
+    font-size: 28px;
+  }
+}
