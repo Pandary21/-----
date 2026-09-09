@@ -100,6 +100,17 @@ body {
   line-height: 2.1;
 }
 
+/* 联系方式链接：继承名片配色，并保留清晰的悬停反馈 */
+.contact-list a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-list a:hover {
+  color: #5c6cff;
+}
+
 .icon {
   display: inline-flex;
   justify-content: center;
